@@ -1,0 +1,14 @@
+/home/ruanfernandes/Calc/obj/Debug/net10.0/Calc.GeneratedMSBuildEditorConfig.editorconfig
+/home/ruanfernandes/Calc/obj/Debug/net10.0/Calc.AssemblyInfoInputs.cache
+/home/ruanfernandes/Calc/obj/Debug/net10.0/Calc.AssemblyInfo.cs
+/home/ruanfernandes/Calc/obj/Debug/net10.0/Calc.csproj.CoreCompileInputs.cache
+/home/ruanfernandes/Calc/bin/Debug/net10.0/Calc
+/home/ruanfernandes/Calc/bin/Debug/net10.0/Calc.deps.json
+/home/ruanfernandes/Calc/bin/Debug/net10.0/Calc.runtimeconfig.json
+/home/ruanfernandes/Calc/bin/Debug/net10.0/Calc.dll
+/home/ruanfernandes/Calc/bin/Debug/net10.0/Calc.pdb
+/home/ruanfernandes/Calc/obj/Debug/net10.0/Calc.dll
+/home/ruanfernandes/Calc/obj/Debug/net10.0/refint/Calc.dll
+/home/ruanfernandes/Calc/obj/Debug/net10.0/Calc.pdb
+/home/ruanfernandes/Calc/obj/Debug/net10.0/Calc.genruntimeconfig.cache
+/home/ruanfernandes/Calc/obj/Debug/net10.0/ref/Calc.dll
